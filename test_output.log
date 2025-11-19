@@ -1,0 +1,29 @@
+================================================================================
+V36.15 WITH SEGMENTATION - Test on Backpack_1
+================================================================================
+
+Configuration:
+  - SAHI: Enabled (512x512, overlap 0.2)
+  - Adaptive threshold: Top 15% (lowered to catch more frames)
+  - Temporal tracking: Enabled (gap=10)
+  - Interpolation: Enabled (max_gap=5)
+  - Spatial prior: 1.2x for top-left
+  - Segment detection: Enabled (gap=60 frames, merge=40, min_len=20)
+  - Outlier filtering: IMPROVED (cluster-based removal)
+
+Expected runtime: 7-8 minutes
+Expected segments: 4-5 (GT has 5)
+Expected: Remove false segment at 1212-1345
+================================================================================
+
+[1/3] Initializing V36.15 with SEGMENTATION (FIXED)...
+[V36.15 with SEGMENTATION] Initializing pipeline...
+  Features:
+    - SAHI: Enabled
+    - Spatial prior: 1.2x for top-left
+    - Adaptive threshold: Top 15%
+    - Temporal tracking: Enabled (gap=10)
+    - Interpolation: Enabled (max=5)
+    - Segment detection: Enabled (gap=60)
+  Loading SAHI detector...
+Using cache found in C:\Users\USER/.cache\torch\hub\facebookresearch_dinov2_main
